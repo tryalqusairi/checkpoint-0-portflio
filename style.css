@@ -14,3 +14,9 @@ nav a {
 img {
   width: 300px;
 }
+
+.content-section {
+  margin-bottom: 30px;
+  padding: 20;
+  background: white;
+}
