@@ -1,3 +1,9 @@
+:root {
+  --space-sm: 8px;
+  --space-md: 16p;
+  --space-lg: 24;
+}
+
 body {
   background-color: #f5f5f5;
 }
@@ -8,7 +14,7 @@ h1 {
 }
 
 nav a {
-  margin-right: 15px;
+  margin-right: var(--space-md);
 }
 
 img {
@@ -16,14 +22,14 @@ img {
 }
 
 .content-section {
-  margin-bottom: 30px;
+  margin-bottom: var(--space-lg);
   padding: 20;
   background: white;
 }
 
 section {
-  padding: 20px;
-  margin-bottom: 24px;
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
   background-color: white;
 }
 
