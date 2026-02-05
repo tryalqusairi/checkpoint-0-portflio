@@ -1,7 +1,7 @@
 :root {
   --space-sm: 8px;
-  --space-md: 16p;
-  --space-lg: 24;
+  --space-md: 16px;
+  --space-lg: 24px;
 }
 
 body {
@@ -23,7 +23,7 @@ img {
 
 .content-section {
   margin-bottom: var(--space-lg);
-  padding: 20;
+  padding: 20px;
   background: white;
 }
 
@@ -37,3 +37,4 @@ main {
   max-width: 800px;
   margin: 0 auto;
 }
+
